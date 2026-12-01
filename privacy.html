@@ -81,7 +81,7 @@
   </section>
   <section class="section" style="padding-top:24px">
     <div class="container prose">
-      <p><strong>Last updated:</strong> November 22, 2026</p>
+      <p><strong>Last updated:</strong> December 1, 2026</p>
       <p>This policy covers connexcy.com, the Connexcy web app at app.connexcy.com and the Connexcy iPhone app. "Connexcy", "we" and "us" mean the operator of those services. We don't sell your information, we don't use it for advertising, and we don't track you across other companies' apps or websites.</p>
 
       <h2>Information we collect</h2>
@@ -89,6 +89,7 @@
         <li><strong>Account details:</strong> your name, work email, job title and profile photo if you add one, your company's name, and your password (stored only as a one-way hash). If you turn on two-step sign-in we keep the authenticator key and hashed recovery codes.</li>
         <li><strong>Your company's records:</strong> the contracts, vendors, invoices, quotes, approvals, budgets, notes and files your company adds, and the text we read from those files so you can search them.</li>
         <li><strong>Activity and security records:</strong> who changed or opened what and when (your company's activity and file access log), sign-in times, failed sign-in attempts and the IP address they came from, and a log of the emails Connexcy sends.</li>
+        <li><strong>Warranties and receipts:</strong> if you track warranties or return windows, the receipt photos and order emails you add, and the items, prices, model and serial numbers, stores and dates in them. Personal accounts (made in the iPhone app) hold only this and your sign-in details.</li>
         <li><strong>Website forms:</strong> when you ask for a demo or join the beta on connexcy.com, the name, email, company and message you type.</li>
         <li><strong>Billing:</strong> your plan and Stripe's customer and subscription references. Card details go straight to Stripe; we never see or store card numbers.</li>
       </ul>
@@ -98,7 +99,8 @@
       <ul>
         <li><strong>Signing in:</strong> after you sign in, the app keeps a sign-in token in your iPhone's Keychain, on that device only. We store only a hash of it, with the device name you see in iOS, so you can be signed out remotely. Signing out, changing your password or using "Sign out everywhere" ends it.</li>
         <li><strong>Notifications:</strong> if you turn on notifications, your iPhone gives the app a push token, which we store with your account to send renewal reminders and approval requests through Apple's Push Notification service. Signing out of the app removes it.</li>
-        <li><strong>No tracking:</strong> the app has no advertising, no analytics or tracking tools, and doesn't access your location, contacts, photos, camera or microphone.</li>
+        <li><strong>Camera and photos:</strong> the app uses the camera, or a photo you pick, only when you add a receipt. It sees only the photos you choose.</li>
+        <li><strong>No tracking:</strong> the app has no advertising, no analytics or tracking tools, and doesn't access your location, contacts or microphone.</li>
       </ul>
 
       <h2>How we use it</h2>
@@ -112,7 +114,7 @@
         <li><strong>Our email providers</strong> deliver the emails Connexcy sends and the ones you send us.</li>
         <li><strong>Stripe</strong> processes payments for paid plans.</li>
         <li><strong>Apple</strong> delivers iPhone notifications if you turn them on.</li>
-        <li><strong>Anthropic</strong> provides the optional AI features (reading terms from an uploaded contract, reviewing a quote). The contract or quote text is sent to Anthropic's API only when someone in your company uses one of these features; Anthropic doesn't train its models on that data.</li>
+        <li><strong>Anthropic</strong> provides the AI features (reading terms from an uploaded contract, reviewing a quote, reading a receipt photo or order email you add for warranty tracking). The document, photo or email is sent to Anthropic's API only when one of these features is used; Anthropic doesn't train its models on that data.</li>
         <li><strong>Slack or Microsoft Teams</strong> receive short messages about renewals, approvals and flagged invoices, only if your company's admin connects a channel.</li>
         <li><strong>GBTech.ai</strong> (Global Bandwidth Technologies), our partner for "Get a better deal" requests, receives the contract's details only when you ask a specialist to review it, and its files only if you tick the box allowing that.</li>
       </ul>
